@@ -1,0 +1,6 @@
+verilog work axis_fifo.v
+verilog work sobel_calc.v
+verilog work sobel_mag_stage.v
+verilog work sobel_sqrt.v
+verilog work sobel_core.v
+verilog work top.v
